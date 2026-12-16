@@ -141,10 +141,11 @@ l
 
 .tempos {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 180px));
+  justify-content: center;
   gap: .75rem;
-  max-width: 600px;
-  margin: 1.5rem auto; 
+  margin: 1.5rem 0;
+  padding: 0 1rem 0 200px; 
 }
 .tempos article {
   padding: .6rem .75rem;
